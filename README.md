@@ -149,8 +149,9 @@ I'm interested in:
 ## 📫 Contact & Connect
 
 - **GitHub:** [@vahidna3ri](https://github.com/vahidna3ri)
-- **LinkedIn:** Add your LinkedIn profile URL
-- **Email:** Add your professional email address
+- **LinkedIn:** [vahidna3ri](https://www.linkedin.com/in/vahidna3ri/)
+- **Email:** [vahid.na3ri@gmail.com](mailto:vahid.na3ri@gmail.com)
+- **Phone:** [09300012166](tel:+989300012166)
 
 ---
 
